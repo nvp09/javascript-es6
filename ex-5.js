@@ -1,5 +1,7 @@
 function sum() {
   // Start coding here !
+  let total = rest.reduce((acc,cur) => acc + cur,0)
+  return num1 + total;
 }
 
 let result1 = sum(1, 2, 3, 4, 5, 6, 7, 8);
